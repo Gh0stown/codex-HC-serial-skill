@@ -1,0 +1,4 @@
+interface:
+  display_name: "HC Car Bluetooth Serial Control"
+  short_description: "Persistent HC-06 serial control and safe car tuning"
+  default_prompt: "Use $control-hc-car-serial to connect to the HC-06 car over COM19 and query its current status safely."
